@@ -1,0 +1,27 @@
+[
+    {
+        "id": "91b1c846-b03a-4569-b5c1-2c6165956f8f",
+        "nombre": "llanta",
+        "precio": 500.0
+    },
+    {
+        "id": "d130b13c-38a9-44cf-9a02-3f1e6c4572ad",
+        "nombre": "camara 17",
+        "precio": 60.0
+    },
+    {
+        "id": "83a9d2e3-a87c-411a-abd8-5ce5bf261f89",
+        "nombre": "caramel",
+        "precio": 5.0
+    },
+    {
+        "id": "d991c5c1-e89a-4fc2-a220-84207317e4aa",
+        "nombre": "caramelo",
+        "precio": 50.0
+    },
+    {
+        "id": "de2a02dc-4102-425b-bb22-05bbc5257a9f",
+        "nombre": "bastón",
+        "precio": 5.0
+    }
+]

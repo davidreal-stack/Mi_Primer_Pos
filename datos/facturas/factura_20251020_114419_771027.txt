@@ -1,0 +1,17 @@
+Ticket n°:9 - InvoiceDirect
+G&S Refacciones y Accesorios
+Fecha: 2025-10-20 11:44:19
+Diego Diaz de Berlanga 514
+Valle de Santo Santo Domingo 1er Sector
+RFC GAMB830203U84
+81-2440-7199
+Cliente: Cliente
+--------------------------------
+caramel                   $25.00
+  5 x $5.00
+--------------------------------
+SUBTOTAL                  $25.00
+IVA TOTAL                  $4.00
+TOTAL                     $29.00
+--------------------------------
+¡Gracias por su compra!

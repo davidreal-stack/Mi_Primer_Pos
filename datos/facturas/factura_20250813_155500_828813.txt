@@ -1,0 +1,14 @@
+Ticket n°:1 - InvoiceDirect
+Fecha: 2025-08-13 15:55:00
+Diego Diaz de Berlanga 514
+Valle de Santo Santo Domingo 1er Sector
+RFC GAMB830203U84
+81-2440-7199
+Cliente: Cliente
+--------------------------------
+llanta                   $500.00
+  1 x $500.00
+--------------------------------
+TOTAL                    $500.00
+--------------------------------
+¡Gracias por su compra!

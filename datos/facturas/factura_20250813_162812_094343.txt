@@ -1,0 +1,18 @@
+Ticket n°:3 - InvoiceDirect
+Fecha: 2025-08-13 16:28:12
+Diego Diaz de Berlanga 514
+Valle de Santo Santo Domingo 1er Sector
+RFC GAMB830203U84
+81-2440-7199
+Cliente: Martin Sanchez
+--------------------------------
+llanta                  $1000.00
+  2 x $500.00
+camara 17                $120.00
+  2 x $60.00
+instalacion llanta       $200.00
+  2 x $100.00
+--------------------------------
+TOTAL                   $1320.00
+--------------------------------
+¡Gracias por su compra!

@@ -1,0 +1,19 @@
+Ticket n°:7 - InvoiceDirect
+G&S Refacciones y Accesorios
+Fecha: 2025-08-13 20:39:03
+Diego Diaz de Berlanga 514
+Valle de Santo Santo Domingo 1er Sector
+RFC GAMB830203U84
+81-2440-7199
+Cliente: Cliente
+--------------------------------
+llanta                   $500.00
+  1 x $500.00
+camara 17                 $60.00
+  1 x $60.00
+--------------------------------
+SUBTOTAL                 $560.00
+IVA TOTAL                  $0.00
+TOTAL                    $560.00
+--------------------------------
+¡Gracias por su compra!

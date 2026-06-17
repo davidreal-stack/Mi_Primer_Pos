@@ -1,0 +1,19 @@
+Ticket n°:11 - InvoiceDirect
+G&S Refacciones y Accesorios
+Fecha: 2026-02-03 15:03:56
+Diego Diaz de Berlanga 514
+Valle de Santo Santo Domingo 1er Sector
+RFC GAMB830203U84
+81-2440-7199
+Cliente: Cliente
+--------------------------------
+mano de obra             $100.00
+  1 x $100.00
+llanta                   $500.00
+  1 x $500.00
+--------------------------------
+SUBTOTAL                 $600.00
+IVA TOTAL                 $96.00
+TOTAL                    $696.00
+--------------------------------
+¡Gracias por su compra!
